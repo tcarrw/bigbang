@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Primordial τ — Origins of the Big Bang</title>
+  <meta name="description" content="A τ-framework synthesis of leading origin scenarios for the Big Bang, with observational tests and checklists for distinguishing inflation, bounces, bubble nucleation, and τ phase transitions." />
+
+  <style>
+    :root{
+      --bg:#0b0f19;--panel:#121827;--ink:#e6e8ee;--muted:#a3acc2;
+      --accent:#7c3aed;--accent-2:#f59e0b;--rule:#2a3348;--code:#0e1422;
+      --link:#9aa8ff;--maxw:980px;
+    }
+    @media (prefers-color-scheme: light){
+      :root{--bg:#ffffff;--panel:#f6f7fb;--ink:#0f1222;--muted:#4a546e;
+        --rule:#e4e7f0;--code:#f1f3f9;--link:#2b59ff;}
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:
+        radial-gradient(1200px 800px at 20% -10%, rgba(124,58,237,.08), transparent 45%),
+        radial-gradient(1000px 700px at 110% 10%, rgba(245,158,11,.08), transparent 40%),
+        var(--bg);
+      color:var(--ink);
+      font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+    }
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:48px 20px 96px}
+    header{text-align:center;margin-bottom:32px}
+    .logo{
+      font-size:clamp(36px,6vw,64px);
+      font-weight:800;
+      letter-spacing:2px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      display:inline-block;
+      margin-bottom:12px;
+    }
+    h1{margin:0 0 8px;font-size:clamp(26px,4.5vw,38px);line-height:1.2}
+    .subtitle{color:var(--muted);font-size:15px}
+    .meta{margin-top:8px;color:var(--muted);font-size:14px}
+    nav{margin:26px auto;max-width:740px;text-align:left;background:var(--panel);
+      border:1px solid var(--rule);border-radius:12px;padding:16px 20px}
+    nav a{color:var(--link);text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    nav ul{margin:0;padding-left:18px}
+    section{background:rgba(255,255,255,.02);border:1px solid var(--rule);
+      border-radius:16px;padding:24px 20px;margin:18px 0}
+    h2{margin:0 0 8px;font-size:clamp(20px,3.5vw,26px)}
+    h3{margin:16px 0 8px;font-size:18px}
+    p{margin:10px 0 0}
+    .equation{display:block;margin:12px 0;padding:12px 14px;background:var(--code);
+      border:1px solid var(--rule);border-radius:10px;
+      font-family:ui-monospace,Menlo,Consolas,"Courier New",monospace;overflow:auto;white-space:nowrap}
+    .abstract{font-style:italic;color:var(--muted)}
+    .callout{padding:14px;border:1px dashed var(--rule);border-radius:12px;background:rgba(245,158,11,.08)}
+    footer{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+    table{width:100%;border-collapse:collapse;margin:8px 0}
+    th,td{border:1px solid var(--rule);padding:8px;vertical-align:top}
+    th{background:var(--panel);text-align:left}
+    code{background:var(--code);padding:1px 4px;border-radius:4px}
+    @media print{body{background:#fff}nav,section{break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Primordial τ</div>
+      <h1>Primordial τ — Origins of the Big Bang</h1>
+      <div class="subtitle">Inflation, bounces, bubbles, baby universes, and τ phase transitions with observational tests</div>
+      <div class="meta">Author: Tristan White • v1.0 • Updated: Mon, Sep 1, 2025, 5:06 PM EDT</div>
+
+      <nav aria-label="Contents">
+        <ul>
+          <li><a href="#abstract">Abstract</a></li>
+          <li><a href="#introduction">1. Introduction</a></li>
+          <li><a href="#scenarios">2. Candidate Origin Scenarios</a></li>
+          <li><a href="#tau">3. τ-Framework Interpretation</a></li>
+          <li><a href="#observables">4. Observables & Distinguishers</a></li>
+          <li><a href="#program">5. Measurement Program</a></li>
+          <li><a href="#implications">6. Implications</a></li>
+          <li><a href="#conclusion">7. Conclusion</a></li>
+          <li><a href="#references">References</a></li>
+          <li><a href="#appendix-a">Appendix A — τ Cosmology Dictionary</a></li>
+          <li><a href="#appendix-b">Appendix B — Test Protocols (Checklist)</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="abstract"><h2>Abstract</h2>
+        <p class="abstract">
+          We synthesize leading proposals for the origin of the Big Bang—quantum fluctuation, inflationary bubble nucleation, bouncing/cyclic cosmology, baby-universe formation, and quantum gravity phase change—and recast them in a τ-first framework where <span class="equation" style="display:inline-block">τ ≡ E/c³ ≡ m/c</span>. We outline observational discriminants (CMB spectra and polarization, primordial gravitational waves, non-Gaussianity, topological defects, neutrino-sector relics) and propose a targeted program to test whether a “primordial τ transition” seeded our universe.
+        </p>
+      </section>
+
+      <section id="introduction"><h2>1. Introduction</h2>
+        <p>
+          Standard cosmology describes the universe from fractions of a second onward with remarkable success, but the physical trigger of the Big Bang remains open. We organize origin ideas into a common τ language: if τ is the substrate unifying energy, mass, and time, the Big Bang may be modeled as a rapid reconfiguration of τ density and its equation of state. This makes explicit predictions for relic signatures.
+        </p>
+      </section>
+
+      <section id="scenarios"><h2>2. Candidate Origin Scenarios</h2>
+        <h3>2.1 Quantum fluctuation / “from the vacuum”</h3>
+        <p>
+          A universe-sized fluctuation of fields tunnels or fluctuates into existence. Observables: near–scale-invariant scalar power, stochastic tensor background.
+        </p>
+
+        <h3>2.2 Inflation & bubble nucleation</h3>
+        <p>
+          A false vacuum decays to a true vacuum; reheating seeds the hot Big Bang. Distinguishers: scalar tilt <span class="equation" style="display:inline-block">n_s</span>, tensor-to-scalar ratio <span class="equation" style="display:inline-block">r</span>, running <span class="equation" style="display:inline-block">α_s</span>, and B-mode polarization; rare bubble-collision circles in the CMB as a smoking gun.
+        </p>
+
+        <h3>2.3 Bounces & cyclic models</h3>
+        <p>
+          The Big Bang is a “bounce” after contraction (ekpyrotic/cyclic). Distinguishers: strongly blue or non-standard tensor spectra, specific non-Gaussian shapes, isocurvature patterns.
+        </p>
+
+        <h3>2.4 Baby universes (black hole genesis)</h3>
+        <p>
+          A parent universe spawns daughter universes inside black holes. Direct tests are difficult; indirect clues may lie in statistical distributions of constants or relic PBH signatures.
+        </p>
+
+        <h3>2.5 Quantum gravity / phase change</h3>
+        <p>
+          At Planck densities, spacetime/τ undergo a phase transition; the Bang is a condensation or symmetry breaking of the τ substrate. Distinguishers: deviations from standard dispersion at extreme energies; specific relations among early-time parameters.
+        </p>
+      </section>
+
+      <section id="tau"><h2>3. τ-Framework Interpretation</h2>
+        <p>
+          We parameterize primordial dynamics in τ units by defining energy density <span class="equation" style="display:inline-block">u</span> and its τ-density <span class="equation" style="display:inline-block">u_τ ≡ u/c³</span>. Friedmann’s equation becomes:
+        </p>
+        <div class="equation">H² = \frac{8πG}{3}\, (c\,u_τ) - \frac{k c²}{a²} + \frac{Λ c²}{3}</div>
+        <p>
+          A “primordial τ transition” is modeled as a rapid evolution in <span class="equation" style="display:inline-block">u_τ(a)</span> and in the effective equation of state <span class="equation" style="display:inline-block">w_τ(a) = P_τ/u_τ</span> with <span class="equation" style="display:inline-block">P_τ ≡ P/c³</span>. Scenarios map to distinct <em>trajectories</em> of <span class="equation" style="display:inline-block">\{u_τ, w_τ\}</span> near the initial epoch.
+        </p>
+        <div class="callout">
+          <strong>τ slow-roll (inflation analogue):</strong>
+          <br/>If an effective field drives <span class="equation" style="display:inline-block">u_τ</span> with <span class="equation" style="display:inline-block">w_τ ≈ -1</span> for a period, scalar/tensor spectra follow from small τ-slopes (ε<sub>τ</sub>, η<sub>τ</sub>).
+        </div>
+      </section>
+
+      <section id="observables"><h2>4. Observables & Distinguishers</h2>
+        <h3>4.1 CMB temperature & polarization</h3>
+        <ul>
+          <li>Scalar spectral index <span class="equation" style="display:inline-block">n_s</span>, running <span class="equation" style="display:inline-block">α_s</span>.</li>
+          <li>Primordial B-modes → tensor-to-scalar ratio <span class="equation" style="display:inline-block">r</span>.</li>
+          <li>Isocurvature fractions; parity-violating TB/EB cross-spectra; cosmic birefringence.</li>
+          <li>Bubble-collision circles or hemispherical asymmetries.</li>
+        </ul>
+
+        <h3>4.2 Gravitational waves</h3>
+        <ul>
+          <li>Stochastic background <span class="equation" style="display:inline-block">Ω<sub>gw</sub>(f)</span> from inflation, phase transitions, or cosmic strings.</li>
+          <li>PTA (nHz), space interferometers (mHz), and ground-based (Hz–kHz) cover complementary bands.</li>
+        </ul>
+
+        <h3>4.3 Relics & defects</h3>
+        <ul>
+          <li>Cosmic strings: line-like CMB features, GW bursts, lensing double images without time delay.</li>
+          <li>Primordial black holes (PBHs): mass spectra, lensing, merger rates.</li>
+          <li>Effective neutrino species <span class="equation" style="display:inline-block">N_eff</span>, light relics, axion signatures.</li>
+        </ul>
+
+        <h3>4.4 Late-time tensions as windows</h3>
+        <ul>
+          <li>Hubble tension, S<sub>8</sub> tension: may hint at nonstandard early τ-evolution.</li>
+          <li>BAO/SN Ia constraints on <span class="equation" style="display:inline-block">u_τ(a)</span> parametrizations.</li>
+        </ul>
+      </section>
+
+      <section id="program"><h2>5. Measurement Program</h2>
+        <ol>
+          <li><strong>CMB polarization (next generation):</strong> Map large-scale B-modes to reach <span class="equation" style="display:inline-block">r ≲ 10^{-3}</span>; search TB/EB, anisotropies, and ring-like collisions.</li>
+          <li><strong>Multi-band GW background:</strong> Combine PTA, space, and ground detectors to reconstruct <span class="equation" style="display:inline-block">Ω<sub>gw</sub>(f)</span> slope and features (phase transitions vs inflation).</li>
+          <li><strong>Defect hunts:</strong> High-resolution lensing surveys for string-like discontinuities; burst searches.</li>
+          <li><strong>Relic census:</strong> Tighten <span class="equation" style="display:inline-block">N_eff</span>, axion constraints, neutrino masses; probe PBH mass windows.</li>
+          <li><strong>τ-cosmology fits:</strong> Rewrite Friedmann/perturbations in τ units and fit <span class="equation" style="display:inline-block">u_τ(a), w_τ(a)</span> jointly with CMB+BAO+SN to identify τ-transition traces.</li>
+        </ol>
+      </section>
+
+      <section id="implications"><h2>6. Implications</h2>
+        <ul>
+          <li>A detection of primordial B-modes with specific tilt would strongly favor inflation-like τ slow-roll.</li>
+          <li>Blue tensor spectra or specific NG shapes would elevate bounce/ekpyrotic models.</li>
+          <li>Defects or PBH relics point to symmetry breaking or first-order transitions in the primordial τ medium.</li>
+          <li>If τ-fits reduce late-time tensions, a τ transition becomes a compelling organizing principle.</li>
+        </ul>
+      </section>
+
+      <section id="conclusion"><h2>7. Conclusion</h2>
+        <p>
+          The origin of the Big Bang may be read in relic patterns rather than viewed directly. Casting origin scenarios in τ variables makes their predictions commensurable and testable. Whether the universe began as a fluctuation, a bubble, a bounce, or a τ phase change, the sky still carries the ledger entries we need to tell these stories apart.
+        </p>
+      </section>
+
+      <section id="references"><h2>References</h2>
+        <ol>
+          <li>Guth, A. — Inflationary universe proposals.</li>
+          <li>Steinhardt & Turok — Cyclic/ekpyrotic cosmology.</li>
+          <li>Linde, A. — Chaotic/eternal inflation and bubble universes.</li>
+          <li>Mukhanov — Physical Foundations of Cosmology.</li>
+          <li>White, T. (2025). <em>Unified Temporal–Energetic Geometry</em>; <em>Cosmic τ</em> series.</li>
+        </ol>
+      </section>
+
+      <section id="appendix-a"><h2>Appendix A — τ Cosmology Dictionary</h2>
+        <div class="equation">τ ≡ E/c³ ≡ m/c</div>
+        <div class="equation">u_τ ≡ u/c³, P_τ ≡ P/c³, w_τ ≡ P_τ/u_τ = w</div>
+        <div class="equation">H² = (8πG/3)(c u_τ) - k c²/a² + Λ c²/3</div>
+        <div class="equation">P_s(k) = A_s (k/k_*)^{n_s-1 + \frac{1}{2}α_s \ln(k/k_*)}</div>
+        <div class="equation">r ≡ P_t/P_s, Ω_{gw}(f) ↔ tensor spectrum</div>
+        <div class="equation">N_eff, f_{NL}^{local,equil,ortho}, \text{isocurvature}, \text{strings}, \text{PBHs}</div>
+        <div class="equation">τ\text{-slow-roll: } ε_τ ≡ \frac{M_{pl}²}{2}\left(\frac{V_τ'}{V_τ}\right)²,\; η_τ ≡ M_{pl}² \frac{V_τ''}{V_τ}</div>
+      </section>
+
+      <section id="appendix-b"><h2>Appendix B — Test Protocols (Checklist)</h2>
+        <h3>B.1 CMB Focus</h3>
+        <table>
+          <tr><th>Goal</th><th>Measurement</th><th>Signature</th><th>Implication</th></tr>
+          <tr>
+            <td>Primordial tensors</td>
+            <td>Large-scale B-modes</td>
+            <td>r–n_t relation; delensing residuals</td>
+            <td>Inflation-like τ slow-roll</td>
+          </tr>
+          <tr>
+            <td>Bubble collisions</td>
+            <td>Ring/circle searches in T/E/B</td>
+            <td>Concentric low-variance features</td>
+            <td>False-vacuum decay/bubbles</td>
+          </tr>
+          <tr>
+            <td>Parity & birefringence</td>
+            <td>TB/EB cross-spectra</td>
+            <td>Nonzero TB/EB, angle drift</td>
+            <td>Exotic fields / τ-axion couplings</td>
+          </tr>
+          <tr>
+            <td>Isocurvature/NG</td>
+            <td>f_NL, isocurvature modes</td>
+            <td>Local/equil/ortho shapes</td>
+            <td>Multi-field or bounce τ-dynamics</td>
+          </tr>
+        </table>
+
+        <h3>B.2 Gravitational Wave Ladder</h3>
+        <table>
+          <tr><th>Band</th><th>Facility Class</th><th>Signature</th><th>Model handle</th></tr>
+          <tr>
+            <td>nHz</td>
+            <td>Pulsar timing arrays</td>
+            <td>Red spectra, bumps</td>
+            <td>Strings, phase transitions</td>
+          </tr>
+          <tr>
+            <td>mHz</td>
+            <td>Space interferometers</td>
+            <td>Stochastic background</td>
+            <td>First-order transitions, inflation tails</td>
+          </tr>
+          <tr>
+            <td>Hz–kHz</td>
+            <td>Ground interferometers</td>
+            <td>High-frequency tail</td>
+            <td>Exotic early τ processes</td>
+          </tr>
+        </table>
+
+        <h3>B.3 Relics & Late-Time Tensions</h3>
+        <table>
+          <tr><th>Probe</th><th>Observable</th><th>Use</th></tr>
+          <tr>
+            <td>Light relics</td>
+            <td>N_eff, axion windows</td>
+            <td>Dark sector during τ transition</td>
+          </tr>
+          <tr>
+            <td>PBHs/strings</td>
+            <td>Lens/burst/merger stats</td>
+            <td>Symmetry breaking / first-order transitions</td>
+          </tr>
+          <tr>
+            <td>BAO + SN Ia</td>
+            <td>w(a), H(z)</td>
+            <td>Fit u_τ(a) anomalies</td>
+          </tr>
+        </table>
+
+        <h3>B.4 τ-Fit Workflow</h3>
+        <ol>
+          <li>Rewrite background & perturbation equations in τ units.</li>
+          <li>Choose minimal <code>u_τ(a), w_τ(a)</code> param (e.g., piecewise or spline near z ≳ 10⁶).</li>
+          <li>Fit jointly to CMB + BAO + SN + GW background; report Bayes factors vs ΛCDM.</li>
+          <li>Cross-check with relic counts (N_eff, Σm_ν) and defect limits.</li>
+        </ol>
+
+        <h3>B.5 Reporting</h3>
+        <ul>
+          <li>Quote posteriors for <code>r, n_s, α_s, f_NL, N_eff</code> and τ-parameters.</li>
+          <li>Publish delensed B-mode and TB/EB spectra with systematics budget.</li>
+          <li>Provide open chains and τ-code for reproducibility.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>© <span id="y"></span> Tristan White • Creative Commons BY-NC-SA 4.0</footer>
+  </div>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
